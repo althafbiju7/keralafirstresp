@@ -1,0 +1,132 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+.naviga {
+background-color:lightgrey ;  
+}
+.menu{
+    margin-left: 800px;
+}
+.naviga ul .menu{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.naviga img {
+    height: 40px;
+    width: 65px;
+    margin-left: 185px;
+}
+
+button{
+    height: 35px;
+    border-radius: 5px;
+    width: 80px;
+    background-color: black;
+    color: white;
+}
+
+.maindiv{
+    display: flex;
+    gap: 60px;
+    /* margin-left: 150px; */
+    /* margin-top: 120px; */
+    font-family: sans-serif;
+}
+
+.maindiv{
+    margin-right: auto;
+    /* background-image: url(https://media.istockphoto.com/id/540533738/photo/blue-background.jpg?s=612x612&w=0&k=20&c=X3doabKNqbK6hBhq7vq5c8zQOYwycVFubOkxZC9NMoc=) ; */
+    height: 500px;
+    margin-top: 100px;
+}
+
+.contentmaindiv{
+    margin-left: 190px;
+}
+.boxdiv{
+    display: flex;
+    gap: 150px;
+}
+
+.boxdivtwo{
+    display: flex;
+    gap: 150px;
+}
+
+.boxdiv .boxea{
+    border: 1px solid black;
+    height: 70px;
+    width: 190px;
+    border-radius: 10px;
+}
+
+.boxdiv .boxeb{
+    border: 1px solid black;
+     height: 70px;
+    width: 190px;
+    border-radius: 10px;
+}
+
+.boxdivtwo .boxec{
+    border: 1px solid black;
+     height: 70px;
+    width: 190px;
+    border-radius: 10px;
+}
+
+.boxdivtwo .boxed{
+    border: 1px solid black;
+     height: 70px;
+    width: 190px;
+    border-radius: 10px;
+}
+
+.formdiv{
+    box-shadow: 2px 4px 4px 2px #e1e1e1 ;
+    height: 400px;
+    width: 550px;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.formcontents{
+    margin-left: 35px;
+    font-size: 17px;
+    margin-top: 40px;
+    /* display: flex; */
+    border: 0px;
+}
+
+.footer img{
+    height: 40px;
+    width: 65px;
+}
+
+.footer{
+    display: flex;
+     margin-left: 185px; 
+    gap: 130px;
+    padding: 50px;
+    font-family: sans-serif;
+}
+
+.footer  i{
+    gap: 90px;
+}
+
+.qlist p{
+    padding: 6px;
+}
+
+.Branches p{
+    padding: 6px;
+}
+
+.Contact p{
+    padding: 6px;
+}
+
+

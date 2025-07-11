@@ -1,0 +1,84 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.naviga {
+background-color:lightgrey ;  
+}
+.menu{
+    margin-left: 800px;
+}
+.naviga ul .menu{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.naviga img {
+    height: 40px;
+    width: 65px;
+    margin-left: 185px;
+}
+button{
+    height: 35px;
+    border-radius: 5px;
+    width: 80px;
+    background-color: black;
+    color: white;
+}
+
+.maindiv{
+    display: flex;
+    gap: 40px;
+    margin-left: 205px;
+    font-family: sans-serif;
+    margin-top: 50px;
+}
+
+.formdiv{
+    border: 1px solid black;
+    height: 740px;
+    width: 500px;
+    border-radius: 10px;
+    background-image: url("https://img.freepik.com/premium-vector/blue-paper-curl-curled-page-corner-with-shadow-blank-sheet-paper-colorful-shiny-foil-design_970024-37968.jpg?semt=ais_hybrid&w=740");
+}
+
+.formcontents{
+    margin-left: 10px;
+}
+
+.heading{
+    margin-top: 150px;
+}
+
+.footer img{
+    height: 40px;
+    width: 65px;
+}
+
+.footer{
+    display: flex;
+     margin-left: 185px; 
+    gap: 130px;
+    padding: 50px;
+    font-family: sans-serif;
+}
+
+.footer  i{
+    gap: 90px;
+}
+
+.qlist p{
+    padding: 6px;
+}
+
+.Branches p{
+    padding: 6px;
+}
+
+.Contact p{
+    padding: 6px;
+}
+
+
