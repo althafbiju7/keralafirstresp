@@ -9,248 +9,436 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
         integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
 </head>
 
 <body>
+
+    <!-- //Navbar -->
     <div class="mp">
-        <div class="naviga">
-            <nav>
-                <ul style="display: flex;">
-                    <div class="photo"><img src="./images/logo.webp"></div>
-                    <div class="menu">
-                        <li style="opacity: 0.7;">Home</li>
-                        <li style="opacity: 0.7;"><a href="./contact.html" style="text-decoration: none;">ContactUs</a></li>
-                        <button ><a href="./regirster.html" style="text-decoration: none; color: white;" >Register</a></button>
-                    </div>
-                </ul>
+        <div class="container-fluid bg-success">
+            <nav class="navbar navbar-expand-lg bg-success">
+                <img src="./images/logo.webp" style="height:40px" width="65px">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-5">
+                        <li class="nav-item p-2">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item p-2">
+                            <a class="nav-link" href="#">Contact</a>
+                        </li>
+                        <a class="nav-link" href="./regirster.html"><button class="btn bg-dark text-white "
+                                type="submit">Register</button></a>
+                    </ul>
+                </div>
             </nav>
         </div>
+    </div>
 
+    <div class="container">
         <div class="parent">
             <div class="heading">
-                <h4><i class="fa-solid fa-lightbulb"></i> Nurturing Knowledge & Cultivating Excellence</h4><br>
-                <h1>Kerala's Pioneering <br>Tuition Center</h1><br>
-                <h5 style="opacity:0.5;">Unlocking the door to academic excellence, one lesson at a time.</h5>
-                <div class="imgline">
-                    <div class="imageline">
-                        <br>
-                        <img src="./images/faceimage.avif" class="imgs imgs1">
-                        <img src="./images/faceimage1.jpg" class="imgs imgs2">
-                        <img src="./images/faceimage2.jpg" class="imgs imgs3">
-                        <img src="./images/faceimage3.webp" class="imgs imgs4">
+                <div class="row">
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                        <h4><i class="fa-solid fa-lightbulb"></i> Nurturing Knowledge & Cultivating Excellence</h4><br>
+                        <h1><b>Kerala's Pioneering Tuition Center</b></h1><br>
+                        <h5 style="opacity:0.5;">Unlocking the door to academic excellence, one lesson at a time.</h5>
+                        <div class="imgline">
+                            <div class="imageline">
+                                <br>
+                                <img src="./images/faceimage.avif" class="imgs imgs1">
+                                <img src="./images/faceimage1.jpg" class="imgs imgs2">
+                                <img src="./images/faceimage2.jpg" class="imgs imgs3">
+                                <img src="./images/faceimage3.webp" class="imgs imgs4">
+                            </div>
+                            <br>
+                            <h5>Trusted by over 65K Students Since 2022</h5>
+                        </div>
                     </div>
-                    <br>
-                    <h5>Trusted by over 65K Students Since 2022</h5>
-                </div>
-            </div>
-            <img src="./images/keralafirst.webp">
-        </div>
-        <br><br><br><br><br><br>
-
-<!-- 
-        SECOND PAGE -->
-
-<div class="secondpagemdiv">
-        <div class="spmain">
-            <div class="imagediv">
-                <img src="./images/girlwithbook.jpg">
-            </div>
-            <div class="headingtwo">
-                <h1>The Premier Tuition Center<br>For Science & Maths</h1><br>
-                <h5>The best cost-efficient choice for parents looking for high-quality education,
-                    Dedicated<br>Timetabled
-                    Lessons Offered with qualified Staff.</h5>
-                    <br><br>
-                <div style="display: flex; gap: 30px;">
-                    <h2><i class="fa-solid fa-graduation-cap" style="color: red;"></i><br> 1K total students</h2>
-                    <h2><i class="fa-solid fa-graduation-cap" style="color: red;"></i><br> 105 Total Instructors</h2>
-                    <h2><i class="fa-solid fa-graduation-cap" style="color: red;"></i><br> 2K+ Total Activities</h2>
-                </div><br><br><br>
-                <div class="booknow">
-                    <div class="bknow">
-                    <button style="height: 50px; width: 120px; ">Book Now</button>
-                    </div>
-                    <div class="star">
-                    <h2 style="font-size: 40px;">4.5
-                        <i class="fa-solid fa-star" style="font-size: small; color: #f1c40f;"></i>
-                        <i class="fa-solid fa-star"style="font-size: small; color: #f1c40f;"></i>
-                        <i class="fa-solid fa-star"style="font-size: small; color: #f1c40f;"></i>
-                        <i class="fa-solid fa-star"style="font-size: small; color: #f1c40f;"></i>
-                    </h2><br>
-                    <p style="margin-left: 100px;">Students Love Us!</p>
+                    <div class="col-12 col-sm-6 col-md-6 col-lg-6">
+                        <!-- <img src="./images/keralafirst.webp"> -->
+                        <img src="./images/keralafirst.webp" class="img-fluid" alt="...">
                     </div>
                 </div>
             </div>
-            <div class="imagediv2">
-                <img src="./images/girlwithbook2.jpg">
-            </div>
-        </div>
-        </div>
-
-        <!-- THIRD PAGE -->
-<div class="thirdpmdiv">
-    <div class="headdiv">
-        <h1>Find Out Why, <span style="color: green;">Kerala</span> First.</h1>
-        <br>
-        <img src="./images/03.webp">
-        </div>
-
-        <div class="firstline">
-            <i class="fa-solid fa-user-tie" style="font-size: 60px; margin-left: 100px; color: #c0392b;" ></i>
-            <h2 style="padding: 10px;">Personalized Tutoring</h2>
-            <br>
-            <p>Our experienced tutors offer one-on-one or small group sessions to provide personalized support and address individual learning needs</p><br>
-            <i class="fa-solid fa-building-columns" style="font-size: 60px;margin-left: 100px; color: #c0392b;""></i>
-            <h2 style="padding: 10px;">Academic Enrichment</h2><br>
-            <p>Our programs go beyond the standard curriculum, providing enrichment opportunities for students who want to deepen their understanding and excel in their studies</p>
-        </div>
-        <div class="secondline">
-            <i class="fa-solid fa-clock" style="font-size: 60px;margin-left: 100px; color: #c0392b;""></i>
-            <h2 style="padding: 10px;">Exam Preparation</h2><br>
-            <p>Whether it's standardized tests, school exams, or college entrance exams, we offer specialized courses to help students excel and achieve their academic goals</p><br>
-            <i class="fa-solid fa-book" style="font-size: 60px;margin-left: 100px; color: #c0392b;""></i>
-            <h2 style="padding: 10px;">Subject Expertise</h2><br>
-            <P>We cover a broad spectrum of subjects, including mathematics, science, language arts, and more. Our tutors are subject-matter experts who can help students grasp even the most challenging topics</P>
         </div>
     </div>
+    <br><br><br><br><br><br>
+
+    <!-- 
+        SECOND PAGE -->
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-4 col-lg-3">
+                <img src="./images/girlwithbook2.jpg" class="img-fluid" alt="...">
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-6" style="margin-bottom: 20px;">
+                <div class="headingtwo">
+                    <h1> <b>The Premier Tuition Center For Science & Maths</b></h1><br>
+                    <h5>The best cost-efficient choice for parents looking for high-quality education,
+                        Dedicated Timetabled
+                        Lessons Offered with qualified Staff.</h5>
+                    <br><br>
+                    <div style="display: flex; gap: 30px; text-align: center;">
+                        <h2><i class="fa-solid fa-graduation-cap" style="color: red;"></i><br> 1K total students
+                        </h2>
+                        <h2><i class="fa-solid fa-graduation-cap" style="color: red;"></i><br> 105 Total
+                            Instructors</h2>
+                        <h2><i class="fa-solid fa-graduation-cap" style="color: red;"></i><br> 2K+ Total
+                            Activities</h2>
+                    </div><br><br>
+                    <div class="star justify-content-center d-flex gap-5">
+                        <button style="height: 50px; width: 120px; border-radius: 10px;">Book Now</button>
+                        <section>
+                            <h2>4.5</h2>
+                            <i class="fa-solid fa-star" style="font-size: small; color: #f1c40f;"></i>
+                            <i class="fa-solid fa-star" style="font-size: small; color: #f1c40f;"></i>
+                            <i class="fa-solid fa-star" style="font-size: small; color: #f1c40f;"></i>
+                            <i class="fa-solid fa-star" style="font-size: small; color: #f1c40f;"></i>
+                            <p>Students Love Us!</p>
+                        </section>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-4 col-lg-3">
+                <img src="./images/girlwithbook2.jpg" class="img-fluid" alt="...">
+            </div>
+        </div>
+    </div><br><br><br><br>
+
+    <!-- THIRD PAGE -->
+
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <!-- Left Image and Heading -->
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h1 class="fw-bold">
+                    Find Out Why, <span class="text-success">Kerala</span> First.
+                </h1>
+                <img src="./images/03.webp" alt="Online Tutoring" class="img-fluid mt-4 rounded-3 shadow">
+            </div>
+
+            <!-- Right Content -->
+            <div class="col-md-6">
+                <div class="row g-4">
+                    <!-- Card 1 -->
+                    <div class="col-sm-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="mb-3 text-warning fs-3">
+                                    <i class="fa-solid fa-user"></i>
+                                </div>
+                                <h5 class="card-title">Personalized Tutoring</h5>
+                                <p class="card-text text-muted">One-on-one or small group sessions to address individual
+                                    learning needs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="col-sm-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="mb-3 text-success fs-3">
+                                    <i class="fa-solid fa-file"></i>
+                                </div>
+                                <h5 class="card-title">Exam Preparation</h5>
+                                <p class="card-text text-muted">Specialized courses for school, college, and entrance
+                                    exams to help students excel.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="col-sm-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="mb-3 text-primary fs-3">
+                                    <i class="fa-solid fa-book"></i>
+                                </div>
+                                <h5 class="card-title">Subject Expertise</h5>
+                                <p class="card-text text-muted">Experts in mathematics, science, and languages help
+                                    students master tough subjects.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="col-sm-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="mb-3 text-purple fs-3">
+                                    <i class="fa-solid fa-graduation-cap"></i>
+                                </div>
+                                <h5 class="card-title">Academic Enrichment</h5>
+                                <p class="card-text text-muted">Beyond curriculum programs for deeper understanding and
+                                    academic success.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br><br>
+
     <!-- FOURTPAGE -->
-               <div class="fourthpagemain">
-                <div class="fpeading">
-                    <h1>Power in a Thoughtful<br>Education Professional Team</h1><br><br>
-                    <h3>A robust force, our expert educators form a thoughtful team, delivering impactful education<br>with strength and unity.</h3><br>
-                <!-- </div> -->
+    <div class="container-fluid">
+        <div class="fourthpagemain">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+                    <div class="fpeading">
+                        <h1><b>Power in a Thoughtful<br>Education Professional Team</b></h1><br><br>
+                        <h5>A robust force, our expert educators form a thoughtful team, delivering impactful
+                            education<br>with
+                            strength and unity.</h5><br>
+                        <!-- </div> -->
 
-                <!-- <div class="fppoints"> -->
-                    <h2><i class="fa-solid fa-square-check" style="color: #28b463 "></i> Experienced and Passionate Educators</h2><br>
-                    <h3>At the core of our success lies a team of seasoned and enthusiastic educators.<br>Their wealth of knowledge and expertise forms the bedrock of our educational<br>approach, ensuring a high standard of instruction.</h3><br>
-                    <h2><i class="fa-solid fa-square-check" style="color: #28b463 ;"></i> Bringing Learning to Life</h2><br>
-                    <h3>Going beyond conventional tutoring, our educators excel at making complex<br>concepts come alive. Through innovative teaching methods, they transform<br>learning into a vibrant and easily understandable experience, fostering engagement<br>and comprehension.</h3><br>
-                    <h2><i class="fa-solid fa-square-check" style="color: #28b463 ;"></i> Mentors, Motivators, and Educational Partners</h2><br>
-                    <h3>We transcend the role of mere tutors, embracing positions as mentors, motivators,<br>and active partners in your child's educational journey. Our commitment extends<br>beyond the classroom as we collaborate to inspire and guide students toward<br>continuous growth and success.</h3>
-                    <button style="margin-top: 20px;">Read more</button>
+                        <!-- <div class="fppoints"> -->
+                        <h2><i class="fa-solid fa-square-check" style="color: #28b463 "></i> Experienced and Passionate
+                            Educators
+                        </h2><br>
+                        <h5>At the core of our success lies a team of seasoned and enthusiastic educators.Their wealth
+                            of
+                            knowledge and expertise forms the bedrock of our educational approach, ensuring a high
+                            standard of
+                            instruction.</h5><br>
+                        <h2><i class="fa-solid fa-square-check" style="color: #28b463 ;"></i> Bringing Learning to Life
+                        </h2><br>
+                        <h5>Going beyond conventional tutoring, our educators excel at making complex concepts come
+                            alive.
+                            Through innovative teaching methods, they transform learning into a vibrant and easily
+                            understandable
+                            experience, fostering engagement and comprehension.</h5><br>
+                        <h2><i class="fa-solid fa-square-check" style="color: #28b463 ;"></i> Mentors, Motivators, and
+                            Educational
+                            Partners</h2><br>
+                        <h5>We transcend the role of mere tutors, embracing positions as mentors, motivators,and active
+                            partners
+                            in your child's educational journey. Our commitment extends beyond the classroom as we
+                            collaborate to
+                            inspire and guide students toward continuous growth and success.</h5>
+                        <button style="margin-top: 20px; width: 120px; border-radius: 10px;">Read more</button>
+                    </div><br><br>
                 </div>
-                <div class="fpimage">
-                    <img src="./images/FPimage.webp">
+                <div class="col-12 col-sm-12 col-md-6 col-lg-6">
+                    <div class="fpimage">
+                        <img src="./images/FPimage.webp" class="img-fluid" alt="...">
+                    </div>
                 </div>
-               </div>
+            </div>
+        </div>
+    </div><br><br><br><br>
 
-               <!-- FIFTHPAGE -->
-                <div class="fifthpagemain">
+    <!-- FIFTHPAGE -->
+    <div class="container">
+        <div class="fifthpagemain">
+            <div class="row">
+                <div class="col-12 col-sm-12 col-lg-6">
                     <div class="fpheading">
-                <h1>Study whenever you<br>want, from any place in<br>the world.</h1>
-                </div>
-                <div class="fpimage">
-                    
-                    <a href="https://youtu.be/tXHviS-4ygo"><img src="./images/fifthpageimage.webp"></a>
-                </div>
-                </div>
-                <br>
-
-                <!-- SIXTHPAGE -->
-                 <div class="sixpagemain">
-                    <div class="sixpageheading">
-                        <div>
-                        <h1>Why choose our<br>classes</h1><br>
-                        <p>Choose us for an unmatched educational experience. Our<br>dedicated team, rich expertise, and personalized approach<br>ensure transformative learning, empowering you to thrive<br>academically and personally. Your success starts here.</p>
-                        </div>
-                        <div class="fbox";><br>
-                            <div style="padding: 10px;">
-                            <i class="fa-solid fa-video" style="font-size: 40px;"></i><br><br>
-                        <h2>Flexible Scheduling</h2><br>
-                        <p>We understand the busy lives of both students and parents. That's why we offer flexible scheduling options to accommodate your needs.</p>
-                        </div>
-                        </div>
-                        <div class="fbox"><br>
-                            <div style="padding: 10px;">
-                            <i class="fa-solid fa-synagogue"  style="font-size: 40px;"></i><br><br>
-                        <h2>Revision through Online Mobile App</h2><br>
-                        <p>In addition to in-person tutoring, we provide the convenience of online learning, allowing students to access our expertise from the comfort of their own homes.</p><br>
-                        </div>
-                        </div>
-                        </div><br><br>
-                        <div class="sixpagesecondhead">
-                            <div class="sbox"><br>
-                                <div style="padding: 10px;">
-                                <i class="fa-solid fa-spinner"style="font-size: 40px;"></i><br><br>
-                        <h2>Progress Monitoring</h2><br>
-                        <p>We keep track of students' progress, providing regular feedback and assessments to ensure they are on the right path to success.</p>
-                        </div>
-                        </div>
-                        <div class="sbox"><br>
-                            <div style="padding: 10px;">
-                            <i class="fa-solid fa-book" style="font-size: 40px;"></i><br><br>
-                        <h2>A Supportive Learning Environment</h2><br>
-                        <p>we foster a positive and encouraging atmosphere where students can feel comfortable asking questions and building confidence in their abilities.</p>
-                        </div>
-                        </div>
+                        <h1>Study whenever you<br>want, from any place in<br>the world.</h1>
                     </div>
-                 </div>
+                </div>
 
-                 <!-- SEVENTHPAGE -->
-                  <div class="seventhpagemain">
-                    <div class="seventhimage">
-                        <img src="./images/seventhpageimage.svg">
+                <div class="col-12 col-sm-12 col-lg-6">
+                    <div class="fpimage">
+                        <a href="https://youtu.be/tXHviS-4ygo"><img src="./images/fifthpageimage.webp" class="img-fluid"
+                                alt="..."></a>
                     </div>
-                    <div class="seventhpagecon">
-                        <h1>EVERYONE IS ABLE TO SHARPEN<br>THEIR SKILLS</h1><br>
-                        <p style="opacity: 0.7;">we believe that education is the key to unlocking the full potential of every student. We are<br>Kerala's premier tuition center, dedicated to providing top-notch educational support and<br>guidance to students of all levels. Our commitment to excellence has made us a trusted<br>name in the world of education.</p><br>
-                        <ul style="list-style: none;">
-                            <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Experienced Faculty</li><br>
-                            <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Online Mobile App Facility</li><br>
-                            <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> 24x7 Doubt clearance Session</li><br>
-                            <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Offline Theoy + Live Sessions</li><br>
-                            <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Weekly Model Exams</li><br>
-                            <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Convenience of paying fees in monthly installments</li>
-                        </ul><br>
-                        <button style="width: 100px; height: 40px;">More about us</button>
-                    </div>
-                  </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <br>
 
-                  <!-- FOOTER -->
-                   <div style="background-color: lightgray">
-                   <div class="footer">
-                    <div class="lastpage">
-                    <img src="./images/logo.webp"><br><br>
-                    <p>The Premier tuition institute in kerala for<br>science and mathematics.</p><br>
-                    <div class="icons"  >
+    <!-- SIXTHPAGE -->
+    <!-- <div class="container-fluid">
+    <div class="sixpagemain">
+        <div class="sixpageheading">
+            <div>
+                <h1>Why choose our<br>classes</h1><br>
+                <p>Choose us for an unmatched educational experience. Our<br>dedicated team, rich expertise, and
+                    personalized approach<br>ensure transformative learning, empowering you to thrive<br>academically
+                    and personally. Your success starts here.</p>
+            </div>
+            <div class="fbox" ;><br>
+                <div style="padding: 10px;">
+                    <i class="fa-solid fa-video" style="font-size: 40px;"></i><br><br>
+                    <h2>Flexible Scheduling</h2><br>
+                    <p>We understand the busy lives of both students and parents. That's why we offer flexible
+                        scheduling options to accommodate your needs.</p>
+                </div>
+            </div>
+            <div class="fbox"><br>
+                <div style="padding: 10px;">
+                    <i class="fa-solid fa-synagogue" style="font-size: 40px;"></i><br><br>
+                    <h2>Revision through Online Mobile App</h2><br>
+                    <p>In addition to in-person tutoring, we provide the convenience of online learning, allowing
+                        students to access our expertise from the comfort of their own homes.</p><br>
+                </div>
+            </div>
+        </div><br><br>
+        <div class="sixpagesecondhead">
+            <div class="sbox"><br>
+                <div style="padding: 10px;">
+                    <i class="fa-solid fa-spinner" style="font-size: 40px;"></i><br><br>
+                    <h2>Progress Monitoring</h2><br>
+                    <p>We keep track of students' progress, providing regular feedback and assessments to ensure they
+                        are on the right path to success.</p>
+                </div>
+            </div>
+            <div class="sbox"><br>
+                <div style="padding: 10px;">
+                    <i class="fa-solid fa-book" style="font-size: 40px;"></i><br><br>
+                    <h2>A Supportive Learning Environment</h2><br>
+                    <p>we foster a positive and encouraging atmosphere where students can feel comfortable asking
+                        questions and building confidence in their abilities.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div> -->
+
+    <div class="container mt-5">
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-6 col-lg-4">
+                <div class="card-body">
+                    <h2 class="card-title"><b>Why choose our classes</b></h2><br>
+                    <p class="card-text">Choose us for an unmatched educational experience. Our dedicated team, rich
+                        expertise, and personalized approach ensure transformative learning, empowering you to thrive
+                        academically and personally. Your success starts here.</p>
+                </div>
+
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-4 mt-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fa-solid fa-video" style="font-size: 30px; color: lightgreen;"></i><br><br>
+                        <h5 class="card-title"><b>Flexible Scheduling</b></h5>
+                        <p class="card-text">We understand the busy lives of both students and parents. That's why we
+                            offer flexible scheduling options to accommodate your needs.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-4 mt-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fa-solid fa-synagogue" style="font-size: 30px; color: lightgreen;"></i><br><br>
+                        <h5 class="card-title"><b>Revision through Online Mobile App</b></h5>
+                        <p class="card-text">In addition to in-person tutoring, we provide the convenience of online
+                            learning, allowing students to access our expertise from the comfort of their own homes.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-4 mt-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fa-solid fa-spinner" style="font-size: 30px; color: lightgreen;"></i><br><br>
+                        <h5 class="card-title"><b>Progress Monitoring</b></h5>
+                        <p class="card-text">We keep track of students' progress, providing regular feedback and
+                            assessments to ensure they are on the right path to success.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-6 col-lg-4 mt-3">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <i class="fa-solid fa-book" style="font-size: 30px; color: lightgreen;"></i><br><br>
+                        <h5 class="card-title"><b>A Supportive Learning Environment</b></h5>
+                        <p class="card-text">We foster a positive and encouraging atmosphere where students can feel
+                            comfortable asking questions and building confidence in their abilities.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div><br><br><br><br>
+
+    <!-- SEVENTHPAGE -->
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <img src="./images/seventhpageimage.svg" class="img-fluid" alt="...">
+            </div>
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6 mt-3">
+                <h2><b>EVERYONE IS ABLE TO SHARPEN THEIR SKILLS</b></h2><br>
+                <p style="opacity: 0.7;">we believe that education is the key to unlocking the full potential of every
+                    student. We are Kerala's premier tuition center, dedicated to providing top-notch educational
+                    support
+                    and guidance to students of all levels. Our commitment to excellence has made us a trusted name in
+                    the world of education.</p>
+                <ul style="list-style: none;">
+                    <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Experienced Faculty</li><br>
+                    <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Online Mobile App Facility</li><br>
+                    <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> 24x7 Doubt clearance Session</li>
+                    <br>
+                    <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Offline Theoy + Live Sessions</li>
+                    <br>
+                    <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Weekly Model Exams</li><br>
+                    <li><i class="fa-solid fa-arrow-right" style="color: blue;"></i> Convenience of paying fees in
+                        monthly
+                        installments</li><br>
+                    <button style="width: 130px; height: 40px; border-radius: 10px;">More about us</button>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- FOOTER -->
+     <div class="container-fluid">
+    <div style="background-color: lightgray">
+        <div class="footer">
+            <div class="lastpage">
+                <img src="./images/logo.webp" class="img-fluid" alt="...">
+                <p>The Premier tuition institute in kerala for science and mathematics.</p>
+                <div class="icons">
                     <i class="fa-brands fa-square-facebook" style="gap: 60px;"></i>
                     <i class="fa-brands fa-instagram" style="gap: 60px;"></i>
                     <i class="fa-brands fa-square-x-twitter"></i>
                     <i class="fa-brands fa-linkedin"></i>
-                    </div>
-                   </div>
-                   <div class="qlist">
-                    <h3>Quick Links</h3><br>
-                    <p>Home</p>
-                    <p>Contact US</p>
-                    <p>Register</p>
-                    <p>Sitemap</p>
-                   </div>
-
-                   <div class="Branches">
-                    <h3>Branches</h3><br>
-                    <p>Kollam</p>
-                    <p>Ernakulam</p>
-                    <p>Thiruvalla</p>
-                    <p>Thrissur</p>
-                   </div>
-
-                   <div class="Contact">
-                    <h3>Contact</h3><br>
-                    <p>Toll free:+1234 568 963</p>
-                    <p>(9:AM to 8:PM IST)</p>
-                    <p>Email:example@gmail.com</p>
-                    <p>Address:Kerala First Tuition Academy</p>
-                    <p>Opposite Students Book Stall</p>
-                    <p>ChurchStop, Chalakudy South Junction</p>
-                   </div>
-                
                 </div>
-                <hr><br>
-                <p style="margin-left: 20px;" >Copyrights ©2023 Kerala First. Build by MashupTech</p><br><br>
-                </div>
+            </div>
+            <div class="qlist">
+                <h3>Quick Links</h3><br>
+                <p>Home</p>
+                <p>Contact US</p>
+                <p>Register</p>
+                <p>Sitemap</p>
+            </div>
+
+            <div class="Branches">
+                <h3>Branches</h3><br>
+                <p>Kollam</p>
+                <p>Ernakulam</p>
+                <p>Thiruvalla</p>
+                <p>Thrissur</p>
+            </div>
+
+            <div class="Contact">
+                <h3>Contact</h3><br>
+                <p>Toll free:+1234 568 963</p>
+                <p>(9:AM to 8:PM IST)</p>
+                <p>Email:example@gmail.com</p>
+                <p>Address:Kerala First Tuition Academy</p>
+                <p>Opposite Students Book Stall</p>
+                <p>ChurchStop, Chalakudy South Junction</p>
+            </div>
+
+        </div>
+        <hr><br>
+        <p style="margin-left: 20px;">Copyrights ©2023 Kerala First. Build by MashupTech</p><br><br>
     </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
 </body>
 </html>
-
-

@@ -1,6 +1,7 @@
 * {
     padding: 0%;
     margin: 0%;
+
 }
 
 .naviga {
@@ -22,17 +23,17 @@
 
 button{
     height: 35px;
-    border-radius: 5px;
+    border-radius: 10px;
     width: 80px;
     background-color: black;
     color: white;
 }
 
-.naviga img {
+/* .naviga img {
     height: 40px;
     width: 65px;
     margin-left: 185px;
-}
+} */
 
 /* .mp .naviga ul{
     display: flex;
@@ -44,21 +45,20 @@ button{
  font-family: sans-serif;
 } */
 
-.parent img {
+/* .parent img {
     height: 500px;
-    width: 700px;
-}
+    width: 600px;
+} */
 
 .parent {
-    display: flex;
+    /* display: flex; */
     margin-top: 100px;
-    margin-left: 190px;
-    gap: 100px;
-
+    /* margin-left: 190px; */
+    /* gap: 100px; */
 }
 
 .parent .heading {
-    margin-top: 150px;
+    margin-top: 130px;
 }
 
 .heading {
@@ -90,9 +90,9 @@ button{
     color: #3b5998;
 } */
 
-.spmain{
+/* .spmain{
     display: flex;
-}
+} */
 
 .buttontwo{
     margin-top: 200px;
@@ -142,16 +142,17 @@ button{
     margin-left: 130px;
 }
 
-.booknow{
-    display: flex;
+/* .booknow{
+    
     gap: 50px;
     margin-left: 150px;
-}
+    
+} */
 
-.booknow .bknow :hover{
+/* .booknow .bknow :hover{
     background-color: lightseagreen;
     
-}
+} */
 .star{
     gap: 10px;
 }
@@ -166,12 +167,12 @@ button{
       width: 600px;
 }
 
-.thirdpmdiv{
+/* .thirdpmdiv{
 display: flex;
 gap: 50px;
 margin-top: 20px;
 height: 600px;
-}
+} */
 .secondline{
     margin-top: 40px;
     font-family: sans-serif;
@@ -186,20 +187,20 @@ height: 600px;
     font-family: sans-serif;
 }
 
-.fourthpagemain{
+/* .fourthpagemain{
     display: flex;
     margin-bottom: 30px;
-}
+} */
 
 .fourthpagemain img{
-    height: 600px;
-    width: 600px;
+    height: 800px;
+    width: 630px;
     margin-left: 10px;
 }
 
 .fourthpagemain .fpeading h1{
     font-family: sans-serif;
-    font-size: 300%;
+    /* font-size: 300%; */
 }
 
 .fourthpagemain .fpeading{
@@ -215,10 +216,10 @@ height: 600px;
   margin-bottom: 50px;
 }
 
-.fifthpagemain{
+/* .fifthpagemain{
     display: flex;
     gap: 170px;
-}
+} */
 
 .fifthpagemain img{
     height: 300px;
@@ -247,14 +248,14 @@ height: 600px;
 }
 
 .sixpagemain .sixpageheading .fbox{
-    height: 250px;
+    height: 320px;
     width: 400px;
     border-radius: 10px;
     background-color:#f2f3f4 ;
 }
 
 .sixpagemain .sixpagesecondhead .sbox{
-    height: 250px;
+    height: 300px;
     width: 400px;
     border-radius: 10px;
     background-color: #f2f3f4 ;
@@ -273,17 +274,17 @@ height: 600px;
     margin-bottom: 70px;
 }
 
-.seventhpagemain{
+/* .seventhpagemain{
     display: flex;
     font-family: sans-serif;
     margin-top: 200px;
     margin-bottom: 100px;
 
-}
+} */
 
-.seventhpagemain .seventhpagecon{
+/* .seventhpagemain .seventhpagecon{
     margin-left: 80px;
-}
+} */
 
 .footer img{
     height: 40px;
@@ -314,3 +315,10 @@ height: 600px;
     padding: 6px;
 }
 
+
+
+/* //Bootstrap */
+
+.navbar .btn a{
+    margin-bottom: 20px;
+}
